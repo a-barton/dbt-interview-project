@@ -1,0 +1,29 @@
+
+version: 2
+models:
+  - name: stg_customers
+    description: "Typed & cleaned customers"
+    columns:
+      - name: customer_id
+        tests: [not_null, unique]
+
+  - name: stg_products
+    description: "Typed & cleaned products"
+    columns:
+      - name: product_id
+        tests: [not_null, unique]
+
+  - name: stg_orders
+    description: "Typed & cleaned orders"
+    columns:
+      - name: order_id
+        tests: [not_null, unique]
+      - name: customer_id
+      
+  - name: stg_order_items
+    description: "Typed & cleaned order line items"
+    columns:
+      - name: order_item_id
+        tests: [not_null, unique]
+      - name: order_id
+      - name: product_id

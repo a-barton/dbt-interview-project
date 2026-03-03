@@ -1,0 +1,55 @@
+# Name your project! Project names should contain only lowercase characters
+# and underscores. A good package name should reflect your organization's
+# name or the intended use of these models
+name: 'datalake_dbt'
+version: '1.0.0'
+config-version: 2
+
+# This setting configures which "profile" dbt uses for this project.
+profile: 'datalake_dbt'
+
+# These configurations specify where dbt should look for different types of files.
+# The `model-paths` config, for example, states that models in this project can be
+# found in the "models/" directory. You probably won't need to change these!
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:         # directories to be removed by `dbt clean`
+  - "target"
+  - "dbt_packages"
+
+
+models:
+  datalake_dbt:
+    +bind: false
+    # Config indicated by + and applies to all files under models/example/
+
+    stage:
+      +schema: stage
+    
+    cdm:
+      +schema: cdm
+
+    base:
+      +schema: base
+    
+    mart:
+      +schema: mart
+
+    
+    # +post-hook: "{{ grant_schema_post_hook() }}"
+
+dispatch:
+  - macro_namespace: datalake_dbt
+    search_order: ['my_project', 'my_org_dbt_helpers','datalake_dbt', 'dbt']
+
+# Variable required for dbt-expectations pkg
+vars:
+  'dbt_date:time_zone': 'Australia/Sydney'
+
+tests:
+  +severity: warn

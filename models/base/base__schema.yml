@@ -1,0 +1,11 @@
+
+version: 2
+models:
+  - name: base_customers
+    description: "Raw customers from seed"
+  - name: base_products
+    description: "Raw products from seed"
+  - name: base_orders
+    description: "Raw orders from seed"
+  - name: base_order_items
+    description: "Raw order_items from seed"

@@ -1,0 +1,7 @@
+order_id,customer_id,order_date,order_status
+100,1,2025-04-10 11:00:00,shipped
+101,2,2025-04-11 16:15:00,shipped
+102,1,2025-04-12 09:05:00,processing
+103,3,2025-04-13 10:10:00,cancelled
+104,4,2025-05-02 13:45:00,shipped
+105,5,2025-05-03 15:20:00,shipped

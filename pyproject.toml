@@ -1,0 +1,14 @@
+[project]
+name = "dbt-interview-project"
+version = "0.1.0"
+description = "Toy example DBT repo"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dbt-core>=1.11.6",
+    "dbt-postgres>=1.10.0",
+    "docker>=7.1.0",
+    "make>=0.1.6.post2",
+    "sqlfluff>=4.0.4",
+    "sqlfluff-templater-dbt>=4.0.4",
+]

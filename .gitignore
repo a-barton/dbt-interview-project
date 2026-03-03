@@ -1,0 +1,15 @@
+.env
+uv.lock
+.venv/
+logs/
+dbt_packages/
+target/
+.user.yml
+profiles.yml
+package-lock.yml
+edr_target/
+target_dev/manifest.json
+edr_report/
+python_packages/
+package-lock.yml
+.vscode/

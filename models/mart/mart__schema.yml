@@ -1,0 +1,9 @@
+
+version: 2
+models:
+  - name: fct_sales_by_customer_month
+    description: "Monthly sales by customer (excludes cancelled orders)"
+    columns:
+      - name: customer_id
+      - name: month_start
+        tests: [not_null]
